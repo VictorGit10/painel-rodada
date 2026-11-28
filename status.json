@@ -1,0 +1,1522 @@
+{
+ "atualizado_em": "2026-11-30T08:09:03-03:00",
+ "maestro": "rodando",
+ "maestro_desde": "2026-11-30T07:53:37-03:00",
+ "parar_de_lancar_em": "2026-11-30T12:00:00-03:00",
+ "pistas": [
+  {
+   "id": "ollama",
+   "nome": "Ollama Cloud",
+   "aberta": true,
+   "motivo": "",
+   "livre_5h": 100.0,
+   "livre_semana": 100.0,
+   "renova_5h": "2026-11-30T09:00:00-03:00",
+   "renova_semana": "2026-12-06T21:00:00-03:00",
+   "piso_semana": 70,
+   "ocupadas": 0,
+   "vagas": 2
+  },
+  {
+   "id": "codex",
+   "nome": "Codex (Windows)",
+   "aberta": true,
+   "motivo": "",
+   "livre_5h": 100.0,
+   "livre_semana": 63.0,
+   "renova_5h": "2026-11-30T12:56:15-03:00",
+   "renova_semana": "2026-12-03T18:14:43-03:00",
+   "piso_semana": 10,
+   "ocupadas": 1,
+   "vagas": 2
+  },
+  {
+   "id": "codex2",
+   "nome": "Codex conta 2 (WSL)",
+   "aberta": true,
+   "motivo": "",
+   "livre_5h": 99.0,
+   "livre_semana": 74.0,
+   "renova_5h": "2026-11-30T12:52:27-03:00",
+   "renova_semana": "2026-12-03T21:52:13-03:00",
+   "piso_semana": 10,
+   "ocupadas": 0,
+   "vagas": 2
+  },
+  {
+   "id": "claude",
+   "nome": "Claude",
+   "aberta": true,
+   "motivo": "",
+   "livre_5h": 90.0,
+   "livre_semana": 15.0,
+   "renova_5h": "2026-11-30T08:59:00-03:00",
+   "renova_semana": "2026-11-30T11:59:00-03:00",
+   "piso_semana": 12,
+   "ocupadas": 0,
+   "vagas": 1
+  }
+ ],
+ "atividades": [
+  {
+   "aguarda": "",
+   "titulo": "Resumo final da rodada",
+   "descricao": "O que ficou pronto, o que precisa de decisão e o que publicar.",
+   "estado": "concluida",
+   "etapa": "resumir",
+   "etapa_tipo": "execução",
+   "etapa_n": 1,
+   "etapas_total": 1,
+   "etapas": [
+    "resumir"
+   ],
+   "rodada": 1,
+   "max_rodadas": 1,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 2,
+   "ultimas": [
+    {
+     "etapa": "resumir",
+     "rodada": 1,
+     "resultado": "interrompida",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-30T07:52:16-03:00",
+     "fim": "2026-11-30T07:53:38-03:00"
+    },
+    {
+     "etapa": "resumir",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "Claude Opus 5.5 medium",
+     "inicio": "2026-11-30T07:53:38-03:00",
+     "fim": "2026-11-30T07:59:49-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-30T07:59:53-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Mapa de pasto: testar um ajuste simples nos dados de satélite",
+   "descricao": "Teste confirmatório, com regra de decisão fixada antes, de uma correção que pode melhorar um mapa de pastagens.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 2,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 4,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:08:53-03:00",
+     "fim": "2026-11-28T16:15:34-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-28T16:18:03-03:00",
+     "fim": "2026-11-28T16:18:43-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:19:06-03:00",
+     "fim": "2026-11-28T16:21:07-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-28T16:21:14-03:00",
+     "fim": "2026-11-28T16:21:55-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T16:22:57-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "App de finanças pessoais: projeções e análises úteis",
+   "descricao": "Refazer a tela de projeções e a aba de análises de um app de orçamento doméstico, com especificação antes do código.",
+   "estado": "precisa_victor",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 5,
+   "etapas_total": 5,
+   "etapas": [
+    "especificar",
+    "congelar",
+    "implementar",
+    "teste",
+    "revisar"
+   ],
+   "rodada": 12,
+   "max_rodadas": 12,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 28,
+   "ultimas": [
+    {
+     "etapa": "revisar",
+     "rodada": 10,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "Claude Opus 5.5 medium",
+     "inicio": "2026-11-29T12:59:17-03:00",
+     "fim": "2026-11-29T13:03:27-03:00"
+    },
+    {
+     "etapa": "implementar",
+     "rodada": 11,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T13:55:25-03:00",
+     "fim": "2026-11-29T14:01:05-03:00"
+    },
+    {
+     "etapa": "teste",
+     "rodada": 11,
+     "resultado": "falhou_teste",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-29T14:01:46-03:00",
+     "fim": "2026-11-29T14:02:09-03:00"
+    },
+    {
+     "etapa": "implementar",
+     "rodada": 12,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T14:02:47-03:00",
+     "fim": "2026-11-29T14:08:47-03:00"
+    },
+    {
+     "etapa": "teste",
+     "rodada": 12,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-29T14:09:00-03:00",
+     "fim": "2026-11-29T14:09:20-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 12,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "Claude Opus 5.5 medium",
+     "inicio": "2026-11-29T14:10:01-03:00",
+     "fim": "2026-11-29T14:14:01-03:00"
+    }
+   ],
+   "concluida_em": null
+  },
+  {
+   "aguarda": "",
+   "titulo": "Sistema financeiro do laboratório: revisão de segurança",
+   "descricao": "Quem consegue ver o quê, papel por papel, conferido com testes numa cópia local com dados fictícios.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 3,
+   "etapas_total": 3,
+   "etapas": [
+    "sonda",
+    "auditar",
+    "revisar"
+   ],
+   "rodada": 1,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 3,
+   "ultimas": [
+    {
+     "etapa": "sonda",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-28T16:08:53-03:00",
+     "fim": "2026-11-28T16:09:03-03:00"
+    },
+    {
+     "etapa": "auditar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-28T16:27:17-03:00",
+     "fim": "2026-11-28T16:49:00-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:49:10-03:00",
+     "fim": "2026-11-28T16:54:21-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T16:55:19-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Sistema financeiro do laboratório: quanto sobra em cada item do plano",
+   "descricao": "Fazer a tela mostrar o saldo livre de cada item do plano de trabalho sempre que ele puder ser calculado com segurança.",
+   "estado": "rodando",
+   "etapa": "executar",
+   "etapa_tipo": "execução",
+   "etapa_n": 1,
+   "etapas_total": 3,
+   "etapas": [
+    "executar",
+    "teste",
+    "revisar"
+   ],
+   "rodada": 2,
+   "max_rodadas": 3,
+   "modelo": "GPT-6.2 Sol medium",
+   "desde": "2026-11-30T08:09:01-03:00",
+   "execucoes": 8,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "erro",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-29T12:48:05-03:00",
+     "fim": "2026-11-29T12:50:36-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "erro",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-29T12:54:11-03:00",
+     "fim": "2026-11-29T12:56:41-03:00"
+    },
+    {
+     "etapa": "teste",
+     "rodada": 1,
+     "resultado": "falhou_teste",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-29T13:55:07-03:00",
+     "fim": "2026-11-29T13:55:17-03:00"
+    },
+    {
+     "etapa": "teste",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-29T13:55:36-03:00",
+     "fim": "2026-11-29T13:55:50-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "Claude Opus 5.5 medium",
+     "inicio": "2026-11-29T13:56:31-03:00",
+     "fim": "2026-11-29T13:59:31-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "erro",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-30T07:58:49-03:00",
+     "fim": "2026-11-30T08:05:09-03:00"
+    }
+   ],
+   "concluida_em": null
+  },
+  {
+   "aguarda": "",
+   "titulo": "Dissertação: quanto um teste estatístico consegue detectar",
+   "descricao": "Simulação de Monte Carlo para medir o tamanho e o poder de um teste de precedência usado numa dissertação.",
+   "estado": "concluida",
+   "etapa": "revisar-codigo",
+   "etapa_tipo": "revisão",
+   "etapa_n": 3,
+   "etapas_total": 3,
+   "etapas": [
+    "executar",
+    "revisar-estatistica",
+    "revisar-codigo"
+   ],
+   "rodada": 1,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 3,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:08:53-03:00",
+     "fim": "2026-11-28T16:26:57-03:00"
+    },
+    {
+     "etapa": "revisar-estatistica",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-28T16:29:24-03:00",
+     "fim": "2026-11-28T16:31:44-03:00"
+    },
+    {
+     "etapa": "revisar-codigo",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:33:39-03:00",
+     "fim": "2026-11-28T16:42:20-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T16:42:58-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Modelo pronto para tabelas contra random forest, com poucos exemplos",
+   "descricao": "Teste com regra fixada antes: um modelo de fundação para tabelas acerta mais que o random forest quando só há 50 exemplos rotulados?",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 1,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 2,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:08:53-03:00",
+     "fim": "2026-11-28T16:29:10-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:41:58-03:00",
+     "fim": "2026-11-28T16:48:38-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T16:49:10-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Painel do PC: uma aba para ver o que as IAs estão rodando",
+   "descricao": "Mostrar, numa janela que já existe, os trabalhos em andamento, quanto falta e o que parou de dar sinal.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 3,
+   "etapas_total": 3,
+   "etapas": [
+    "executar",
+    "teste",
+    "revisar"
+   ],
+   "rodada": 3,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 8,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:30:31-03:00",
+     "fim": "2026-11-28T16:35:12-03:00"
+    },
+    {
+     "etapa": "teste",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-28T16:35:42-03:00",
+     "fim": "2026-11-28T16:35:47-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:42:59-03:00",
+     "fim": "2026-11-28T16:48:19-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:49:11-03:00",
+     "fim": "2026-11-28T16:56:31-03:00"
+    },
+    {
+     "etapa": "teste",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-28T16:57:24-03:00",
+     "fim": "2026-11-28T16:57:29-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:58:25-03:00",
+     "fim": "2026-11-28T17:04:46-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T17:05:34-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Triagem de conversas antigas com uma IA",
+   "descricao": "Listar o que ficou pendente em conversas recentes e o que vale retomar.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 2,
+   "max_rodadas": 2,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 4,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:10:58-03:00",
+     "fim": "2026-11-28T16:41:23-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:49:11-03:00",
+     "fim": "2026-11-28T16:53:01-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:53:18-03:00",
+     "fim": "2026-11-28T17:00:28-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T17:00:30-03:00",
+     "fim": "2026-11-28T17:05:10-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T17:05:34-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Sistema financeiro do laboratório: plano para trocar o site antigo pelo novo",
+   "descricao": "Lista do que falta e passo a passo para o site novo tomar o lugar do antigo, incluindo o assistente.",
+   "estado": "precisa_victor",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 3,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 6,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T12:24:20-03:00",
+     "fim": "2026-11-29T12:32:00-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-29T12:32:36-03:00",
+     "fim": "2026-11-29T12:34:06-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T12:34:43-03:00",
+     "fim": "2026-11-29T12:37:33-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-29T12:37:52-03:00",
+     "fim": "2026-11-29T12:39:12-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T13:55:25-03:00",
+     "fim": "2026-11-29T13:58:15-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 3,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Astra medium",
+     "inicio": "2026-11-29T13:58:44-03:00",
+     "fim": "2026-11-29T14:00:34-03:00"
+    }
+   ],
+   "concluida_em": null
+  },
+  {
+   "aguarda": "",
+   "titulo": "Resumo de um artigo científico",
+   "descricao": "Uma página sobre o que o artigo faz, o resultado principal e se vale aprofundar.",
+   "estado": "precisa_victor",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 3,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 6,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:10:58-03:00",
+     "fim": "2026-11-28T16:13:58-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:16:14-03:00",
+     "fim": "2026-11-28T16:17:45-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:21:15-03:00",
+     "fim": "2026-11-28T16:26:29-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:32:39-03:00",
+     "fim": "2026-11-28T16:33:59-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T12:14:42-03:00",
+     "fim": "2026-11-29T12:18:52-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 3,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T12:19:18-03:00",
+     "fim": "2026-11-29T12:20:58-03:00"
+    }
+   ],
+   "concluida_em": null
+  },
+  {
+   "aguarda": "",
+   "titulo": "Três plugins de um assistente de IA: valem a pena?",
+   "descricao": "O que cada um faz, o que já está coberto e em que tarefa real ajudaria.",
+   "estado": "precisa_victor",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 3,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 6,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:14:01-03:00",
+     "fim": "2026-11-28T16:21:13-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:22:58-03:00",
+     "fim": "2026-11-28T16:24:19-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:27:18-03:00",
+     "fim": "2026-11-28T16:33:09-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:34:41-03:00",
+     "fim": "2026-11-28T16:36:11-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T12:14:42-03:00",
+     "fim": "2026-11-29T12:21:12-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 3,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T12:21:21-03:00",
+     "fim": "2026-11-29T12:22:21-03:00"
+    }
+   ],
+   "concluida_em": null
+  },
+  {
+   "aguarda": "",
+   "titulo": "Triagem de conversas abertas com o assistente principal",
+   "descricao": "Para cada conversa em aberto: o que ficou pendente, se vale continuar e o próximo passo.",
+   "estado": "concluida",
+   "etapa": "conferir",
+   "etapa_tipo": "teste",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "conferir"
+   ],
+   "rodada": 1,
+   "max_rodadas": 2,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 2,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "Claude Opus 5.5 medium",
+     "inicio": "2026-11-28T16:26:14-03:00",
+     "fim": "2026-11-28T16:31:36-03:00"
+    },
+    {
+     "etapa": "conferir",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-28T16:35:42-03:00",
+     "fim": "2026-11-28T16:35:43-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T16:36:46-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Sistema financeiro do laboratório: revisão da nova identidade visual",
+   "descricao": "Conferir a marca nova em todas as telas antes de publicar.",
+   "estado": "concluida",
+   "etapa": "teste",
+   "etapa_tipo": "teste",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "revisar-e-corrigir",
+    "teste"
+   ],
+   "rodada": 1,
+   "max_rodadas": 2,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 3,
+   "ultimas": [
+    {
+     "etapa": "revisar-e-corrigir",
+     "rodada": 1,
+     "resultado": "cota",
+     "nota": "",
+     "modelo": "Claude Opus 5.5 medium",
+     "inicio": "2026-11-28T16:38:51-03:00",
+     "fim": "2026-11-28T16:46:02-03:00"
+    },
+    {
+     "etapa": "revisar-e-corrigir",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:55:19-03:00",
+     "fim": "2026-11-28T17:04:40-03:00"
+    },
+    {
+     "etapa": "teste",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "comando",
+     "inicio": "2026-11-28T17:05:35-03:00",
+     "fim": "2026-11-28T17:05:52-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T17:06:35-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "PC: descobrir o que abre uma janela preta que pisca na tela",
+   "descricao": "Diagnóstico só de leitura das tarefas agendadas e programas de inicialização.",
+   "estado": "precisa_victor",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 3,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 6,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T12:24:20-03:00",
+     "fim": "2026-11-29T12:33:40-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T12:34:43-03:00",
+     "fim": "2026-11-29T12:37:03-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T12:38:54-03:00",
+     "fim": "2026-11-29T12:44:54-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T12:45:01-03:00",
+     "fim": "2026-11-29T12:48:01-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T13:55:25-03:00",
+     "fim": "2026-11-29T14:04:05-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 3,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T14:04:55-03:00",
+     "fim": "2026-11-29T14:07:05-03:00"
+    }
+   ],
+   "concluida_em": null
+  },
+  {
+   "aguarda": "",
+   "titulo": "Mapa de Goiás (população, PIB, IDH): acabamento do painel",
+   "descricao": "Fazer o painel caber na tela sem rolagem e enxugar o cabeçalho, conferindo por capturas.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 1,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 2,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T12:24:20-03:00",
+     "fim": "2026-11-29T12:30:00-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T12:30:30-03:00",
+     "fim": "2026-11-29T12:38:11-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-29T12:38:53-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Página de currículos de uma faculdade: duas correções antes de uma aula",
+   "descricao": "Ajustar a classificação 'com evidência' e mostrar o ano de cada evidência.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 1,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 2,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T12:34:44-03:00",
+     "fim": "2026-11-29T12:39:04-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T12:39:55-03:00",
+     "fim": "2026-11-29T12:41:35-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-29T12:41:59-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Mapa de bares de Goiânia: por que duas ruas ficaram vazias",
+   "descricao": "Investigar o pareamento de endereços que zerou duas ruas no piloto.",
+   "estado": "precisa_victor",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 3,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 6,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T12:39:55-03:00",
+     "fim": "2026-11-29T13:07:36-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T13:08:33-03:00",
+     "fim": "2026-11-29T13:11:43-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T13:12:37-03:00",
+     "fim": "2026-11-29T13:44:08-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T13:44:17-03:00",
+     "fim": "2026-11-29T13:48:27-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T14:04:55-03:00",
+     "fim": "2026-11-29T14:12:36-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 3,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T14:13:03-03:00",
+     "fim": "2026-11-29T14:16:53-03:00"
+    }
+   ],
+   "concluida_em": null
+  },
+  {
+   "aguarda": "",
+   "titulo": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro",
+   "descricao": "Estender o piloto de dois bairros para a cidade toda, com metas de qualidade fixadas antes.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 3,
+   "max_rodadas": 3,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 6,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T13:49:21-03:00",
+     "fim": "2026-11-29T14:26:32-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T14:27:19-03:00",
+     "fim": "2026-11-29T14:30:49-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T14:31:26-03:00",
+     "fim": "2026-11-29T14:41:56-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T14:42:40-03:00",
+     "fim": "2026-11-29T14:46:00-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-29T14:46:43-03:00",
+     "fim": "2026-11-29T14:49:43-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 3,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-29T14:49:46-03:00",
+     "fim": "2026-11-29T14:52:57-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-29T14:53:51-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Mapa de pasto: piloto com imagens de seca e de chuva separadas",
+   "descricao": "Piloto pequeno, com teto de gasto e regra de parada, para ver se separar seca e chuva ajuda onde o mapa erra mais.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 2,
+   "max_rodadas": 2,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 4,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:25:05-03:00",
+     "fim": "2026-11-28T18:22:39-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "reprovado",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T18:22:44-03:00",
+     "fim": "2026-11-28T18:26:14-03:00"
+    },
+    {
+     "etapa": "executar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T18:26:48-03:00",
+     "fim": "2026-11-28T18:28:18-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 2,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T18:28:51-03:00",
+     "fim": "2026-11-28T18:31:21-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T18:31:52-03:00"
+  },
+  {
+   "aguarda": "",
+   "titulo": "Mapa de arquivos pesados que podem ser limpos no PC",
+   "descricao": "Só um levantamento: onde está o espaço, o que parece sobra de trabalho antigo e o que é seguro apagar.",
+   "estado": "concluida",
+   "etapa": "revisar",
+   "etapa_tipo": "revisão",
+   "etapa_n": 2,
+   "etapas_total": 2,
+   "etapas": [
+    "executar",
+    "revisar"
+   ],
+   "rodada": 1,
+   "max_rodadas": 2,
+   "modelo": null,
+   "desde": null,
+   "execucoes": 2,
+   "ultimas": [
+    {
+     "etapa": "executar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "GPT-6.2 Sol medium",
+     "inicio": "2026-11-28T16:35:43-03:00",
+     "fim": "2026-11-28T16:54:23-03:00"
+    },
+    {
+     "etapa": "revisar",
+     "rodada": 1,
+     "resultado": "ok",
+     "nota": "",
+     "modelo": "DeepSeek V4.1 Flash max",
+     "inicio": "2026-11-28T16:55:20-03:00",
+     "fim": "2026-11-28T16:57:31-03:00"
+    }
+   ],
+   "concluida_em": "2026-11-28T16:58:25-03:00"
+  }
+ ],
+ "eventos": [
+  {
+   "em": "2026-11-30T08:09:01-03:00",
+   "texto": "Sistema financeiro do laboratório: quanto sobra em cada item do plano: executar (rodada 2) com GPT-6.2 Sol medium (Codex (Windows))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-30T07:59:53-03:00",
+   "texto": "Resumo final da rodada: concluída na rodada 1",
+   "importante": true
+  },
+  {
+   "em": "2026-11-30T07:58:49-03:00",
+   "texto": "Sistema financeiro do laboratório: quanto sobra em cada item do plano: executar (rodada 2) com GPT-6.2 Sol medium (Codex (Windows))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-30T07:53:38-03:00",
+   "texto": "Resumo final da rodada: resumir (rodada 1) com Claude Opus 5.5 medium (Claude)",
+   "importante": false
+  },
+  {
+   "em": "2026-11-30T07:53:38-03:00",
+   "texto": "Resumo final da rodada: resumir foi interrompida; vai ser relançada",
+   "importante": false
+  },
+  {
+   "em": "2026-11-30T07:52:16-03:00",
+   "texto": "Resumo final da rodada: resumir (rodada 1) com GPT-6.2 Sol medium (Codex conta 2 (WSL))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:53:51-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: concluída na rodada 3",
+   "importante": true
+  },
+  {
+   "em": "2026-11-29T14:49:46-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: revisar (rodada 3) com GPT-6.2 Sol medium (Codex conta 2 (WSL))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:49:46-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: executar ok (deepseek); segue para revisar",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:46:43-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: executar (rodada 3) com DeepSeek V4.1 Flash max (Ollama Cloud)",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:46:43-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: revisar não passou; rodada 3 de 3",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:42:40-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: revisar (rodada 2) com GPT-6.2 Sol medium (Codex conta 2 (WSL))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:42:39-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: executar ok (deepseek); segue para revisar",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:31:26-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: executar (rodada 2) com DeepSeek V4.1 Flash max (Ollama Cloud)",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:31:26-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: revisar não passou; rodada 2 de 3",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:27:19-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: revisar (rodada 1) com GPT-6.2 Sol medium (Codex conta 2 (WSL))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:27:19-03:00",
+   "texto": "Mapa de bares e distribuidoras de Goiânia: banco do município inteiro: executar ok (deepseek); segue para revisar",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:17:11-03:00",
+   "texto": "Mapa de bares de Goiânia: por que duas ruas ficaram vazias: revisar não passou depois de 3 rodadas; parei para o Victor olhar",
+   "importante": true
+  },
+  {
+   "em": "2026-11-29T14:14:06-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: revisar não passou depois de 12 rodadas; parei para o Victor olhar",
+   "importante": true
+  },
+  {
+   "em": "2026-11-29T14:13:03-03:00",
+   "texto": "Mapa de bares de Goiânia: por que duas ruas ficaram vazias: revisar (rodada 3) com GPT-6.2 Sol medium (Codex conta 2 (WSL))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:13:02-03:00",
+   "texto": "Mapa de bares de Goiânia: por que duas ruas ficaram vazias: executar ok (deepseek); segue para revisar",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:10:01-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: revisar (rodada 12) com Claude Opus 5.5 medium (Claude)",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:10:00-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: teste ok (comando); segue para revisar",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:09:00-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: teste (rodada 12) com comando local",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:09:00-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: implementar ok (sol); segue para teste",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:07:56-03:00",
+   "texto": "PC: descobrir o que abre uma janela preta que pisca na tela: revisar não passou depois de 3 rodadas; parei para o Victor olhar",
+   "importante": true
+  },
+  {
+   "em": "2026-11-29T14:04:55-03:00",
+   "texto": "Mapa de bares de Goiânia: por que duas ruas ficaram vazias: executar (rodada 3) com DeepSeek V4.1 Flash max (Ollama Cloud)",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:04:55-03:00",
+   "texto": "PC: descobrir o que abre uma janela preta que pisca na tela: revisar (rodada 3) com GPT-6.2 Sol medium (Codex conta 2 (WSL))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:04:55-03:00",
+   "texto": "PC: descobrir o que abre uma janela preta que pisca na tela: executar ok (deepseek); segue para revisar",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:02:47-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: implementar (rodada 12) com GPT-6.2 Sol medium (Codex conta 2 (WSL))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:02:47-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: teste não passou; rodada 12 de 12",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:01:46-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: teste (rodada 11) com comando local",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:01:46-03:00",
+   "texto": "App de finanças pessoais: projeções e análises úteis: implementar ok (sol); segue para teste",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T14:00:45-03:00",
+   "texto": "Sistema financeiro do laboratório: plano para trocar o site antigo pelo novo: revisar não passou depois de 3 rodadas; parei para o Victor olhar",
+   "importante": true
+  },
+  {
+   "em": "2026-11-29T13:59:44-03:00",
+   "texto": "Sistema financeiro do laboratório: quanto sobra em cada item do plano: revisar não passou; rodada 2 de 3",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T13:58:44-03:00",
+   "texto": "Sistema financeiro do laboratório: plano para trocar o site antigo pelo novo: revisar (rodada 3) com GPT-6.2 Astra medium (Codex conta 2 (WSL))",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T13:58:43-03:00",
+   "texto": "Sistema financeiro do laboratório: plano para trocar o site antigo pelo novo: executar ok (sol); segue para revisar",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T13:56:31-03:00",
+   "texto": "Sistema financeiro do laboratório: quanto sobra em cada item do plano: revisar (rodada 1) com Claude Opus 5.5 medium (Claude)",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T13:56:30-03:00",
+   "texto": "Sistema financeiro do laboratório: quanto sobra em cada item do plano: teste ok (comando); segue para revisar",
+   "importante": false
+  },
+  {
+   "em": "2026-11-29T13:55:36-03:00",
+   "texto": "Sistema financeiro do laboratório: quanto sobra em cada item do plano: teste (rodada 1) com comando local",
+   "importante": false
+  }
+ ],
+ "contagem": {
+  "fila": 0,
+  "rodando": 1,
+  "concluida": 14,
+  "precisa_victor": 6,
+  "falhou": 0
+ }
+}
