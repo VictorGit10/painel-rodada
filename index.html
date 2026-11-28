@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rodada autônoma</title>
+<style>
+  :root {
+    --fundo: #f6f5f1; --cartao: #ffffff; --texto: #1d1d1b; --suave: #6b6a65; --linha: #e4e2db;
+    --verde: #2f7d4f; --verde-f: #e3f1e8; --ambar: #a86a00; --ambar-f: #fbefd9; --vermelho: #b3261e; --vermelho-f: #fbe4e2;
+    --azul: #2357a6; --azul-f: #e2ebf8; --barra: #d9d6cc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fundo: #161614; --cartao: #201f1d; --texto: #ecebe6; --suave: #a19f97; --linha: #34332f;
+      --verde: #6cc28f; --verde-f: #1d3326; --ambar: #e0a640; --ambar-f: #3a2e17; --vermelho: #ef7d73; --vermelho-f: #3d1f1c;
+      --azul: #84aef0; --azul-f: #1c2a40; --barra: #3b3a35;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fundo); color: var(--texto);
+         font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 18px 14px 40px; }
+  h1 { font-size: 21px; margin: 0 0 4px; letter-spacing: -.01em; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--suave); margin: 26px 0 10px; font-weight: 600; }
+  .sub { color: var(--suave); font-size: 13px; }
+  .faixa { border-radius: 12px; padding: 12px 14px; margin: 14px 0 6px; font-weight: 600; display: flex; gap: 10px; align-items: center; }
+  .faixa small { font-weight: 400; display: block; color: inherit; opacity: .85; }
+  .ok { background: var(--verde-f); color: var(--verde); }
+  .aviso { background: var(--ambar-f); color: var(--ambar); }
+  .ruim { background: var(--vermelho-f); color: var(--vermelho); }
+  .ponto { width: 10px; height: 10px; border-radius: 50%; background: currentColor; flex: none; }
+  .ok .ponto { animation: pulsa 2s infinite; }
+  @keyframes pulsa { 50% { opacity: .35; } }
+  .numeros { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; }
+  .num { background: var(--cartao); border: 1px solid var(--linha); border-radius: 10px; padding: 8px 4px; text-align: center; }
+  .num b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+  .num span { font-size: 11px; color: var(--suave); }
+  .cartao { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+  .topo { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+  .titulo { font-weight: 600; }
+  .desc { color: var(--suave); font-size: 13px; margin-top: 2px; }
+  .selo { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 2px 9px; white-space: nowrap; }
+  .s-rodando { background: var(--azul-f); color: var(--azul); }
+  .s-fila { background: var(--linha); color: var(--suave); }
+  .s-concluida { background: var(--verde-f); color: var(--verde); }
+  .s-precisa_victor { background: var(--ambar-f); color: var(--ambar); }
+  .s-falhou { background: var(--vermelho-f); color: var(--vermelho); }
+  .etapas { display: flex; gap: 4px; margin: 10px 0 6px; }
+  .etapa { flex: 1; height: 6px; border-radius: 3px; background: var(--barra); }
+  .etapa.feita { background: var(--verde); }
+  .etapa.atual { background: var(--azul); }
+  .etapa.parada { background: var(--ambar); }
+  .linha-info { font-size: 13px; color: var(--suave); }
+  .linha-info b { color: var(--texto); font-weight: 500; }
+  details { margin-top: 8px; font-size: 13px; }
+  summary { cursor: pointer; color: var(--suave); }
+  .hist { margin: 6px 0 0; padding: 0; list-style: none; }
+  .hist li { padding: 4px 0; border-top: 1px solid var(--linha); }
+  .r-ok { color: var(--verde); } .r-reprovado, .r-falhou_teste, .r-interrompida { color: var(--ambar); }
+  .r-erro, .r-cota, .r-rede { color: var(--vermelho); }
+  .pista { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 10px 0; border-top: 1px solid var(--linha); }
+  .pista:first-child { border-top: 0; padding-top: 0; }
+  .pista .nome { font-weight: 600; }
+  .pista .estado { font-size: 12px; text-align: right; }
+  .medidor { grid-column: 1 / -1; display: grid; grid-template-columns: 54px 1fr 42px; gap: 8px; align-items: center; font-size: 12px; color: var(--suave); }
+  .trilho { position: relative; height: 8px; border-radius: 4px; background: var(--barra); overflow: visible; }
+  .cheio { height: 100%; border-radius: 4px; background: var(--azul); }
+  .piso { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--texto); opacity: .55; }
+  .val { text-align: right; font-variant-numeric: tabular-nums; color: var(--texto); }
+  .ev { list-style: none; margin: 0; padding: 0; }
+  .ev li { display: grid; grid-template-columns: 70px 1fr; gap: 8px; padding: 6px 0; border-top: 1px solid var(--linha); font-size: 13px; }
+  .ev li:first-child { border-top: 0; }
+  .ev time { color: var(--suave); font-variant-numeric: tabular-nums; }
+  .ev .imp { font-weight: 600; }
+  .vazio { color: var(--suave); font-size: 13px; }
+  footer { margin-top: 30px; color: var(--suave); font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Rodada autônoma</h1>
+  <div class="sub" id="sub">carregando…</div>
+  <div id="faixa"></div>
+  <div class="numeros" id="numeros"></div>
+
+  <h2>Atividades</h2>
+  <div id="atividades"></div>
+
+  <h2>Cotas</h2>
+  <div class="cartao" id="pistas"></div>
+
+  <h2>O que aconteceu</h2>
+  <div class="cartao"><ul class="ev" id="eventos"></ul></div>
+
+  <footer>Página só de leitura, atualizada pelo PC a cada 5 minutos. Ela não comanda nada. Para pausar ou mudar algo, fale com o Claude no PC.</footer>
+</main>
+<script>
+const REPO = "VictorGit10/painel-rodada";
+const ESTADOS = { rodando: "rodando", fila: "na fila", concluida: "concluída", precisa_victor: "espera você", falhou: "falhou" };
+const RES = { ok: "ok", reprovado: "revisão pediu correções", falhou_teste: "teste falhou", erro: "erro", cota: "sem cota", rede: "rede", interrompida: "interrompida" };
+
+function quando(iso) {
+  if (!iso) return "";
+  const t = new Date(iso), s = (Date.now() - t) / 1000;
+  if (s < 60) return "agora";
+  if (s < 3600) return `há ${Math.round(s / 60)} min`;
+  if (s < 86400) return `há ${Math.floor(s / 3600)} h ${Math.round((s % 3600) / 60)} min`;
+  return t.toLocaleString("pt-BR", { weekday: "short", hour: "2-digit", minute: "2-digit" });
+}
+function hora(iso) { return iso ? new Date(iso).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }) : ""; }
+function diaHora(iso) {
+  const t = new Date(iso), hoje = new Date();
+  return t.toDateString() === hoje.toDateString() ? hora(iso)
+    : t.toLocaleString("pt-BR", { weekday: "short", hour: "2-digit", minute: "2-digit" });
+}
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+async function buscar() {
+  const fontes = location.protocol === "file:" || location.hostname === "localhost" ? ["status.json"] : [
+    `https://api.github.com/repos/${REPO}/contents/status.json?ref=dados&t=${Date.now()}`,
+    `https://raw.githubusercontent.com/${REPO}/dados/status.json?t=${Date.now()}`,
+  ];
+  for (const url of fontes) {
+    try {
+      const r = await fetch(url, { headers: url.includes("api.github") ? { Accept: "application/vnd.github.raw+json" } : {}, cache: "no-store" });
+      if (r.ok) return await r.json();
+    } catch (e) {}
+  }
+  throw new Error("sem dados");
+}
+
+function desenhar(st) {
+  const idade = (Date.now() - new Date(st.atualizado_em)) / 60000;
+  document.getElementById("sub").textContent = `Última notícia do PC: ${diaHora(st.atualizado_em)} (${quando(st.atualizado_em)})`;
+  const k = st.contagem, faixa = document.getElementById("faixa");
+  let cls = "ok", txt = "Tudo andando", det = `${k.rodando} rodando agora`;
+  if (idade > 15) { cls = "ruim"; txt = "O PC parou de dar notícia"; det = "Pode estar desligado, dormindo ou sem internet. Quando ele voltar, o maestro retoma sozinho."; }
+  else if (st.maestro === "pausado") { cls = "aviso"; txt = "Pausado"; det = "Nada novo é lançado até alguém retomar."; }
+  else if (k.falhou || k.precisa_victor) { cls = "aviso"; txt = "Andando, com pendência"; det = `${k.precisa_victor} esperando você, ${k.falhou} com falha`; }
+  else if (!k.rodando && !k.fila) { cls = "ok"; txt = "Rodada terminada"; det = "Não há nada na fila."; }
+  faixa.innerHTML = `<div class="faixa ${cls}"><span class="ponto"></span><div>${txt}<small>${esc(det)}</small></div></div>`;
+  const nums = [["rodando", k.rodando], ["na fila", k.fila], ["prontas", k.concluida], ["esperam você", k.precisa_victor], ["falharam", k.falhou]];
+  document.getElementById("numeros").innerHTML = nums.map(([n, v]) => `<div class="num"><b>${v}</b><span>${n}</span></div>`).join("");
+
+  const at = document.getElementById("atividades");
+  at.innerHTML = st.atividades.length ? st.atividades.map(a => {
+    const barras = a.etapas.map((e, i) => {
+      let c = "";
+      if (a.estado === "concluida" || i < a.etapa_n - 1) c = "feita";
+      else if (i === a.etapa_n - 1) c = (a.estado === "precisa_victor" || a.estado === "falhou") ? "parada" : (a.estado === "rodando" ? "atual" : "");
+      return `<div class="etapa ${c}" title="${esc(e)}"></div>`;
+    }).join("");
+    let info = "";
+    if (a.estado === "rodando") info = `<b>${esc(a.etapa)}</b> com ${esc(a.modelo || "comando local")}, ${quando(a.desde)}`;
+    else if (a.estado === "concluida") info = `Concluída ${quando(a.concluida_em)}`;
+    else if (a.estado === "fila") info = `Próxima etapa: <b>${esc(a.etapa)}</b>${a.aguarda ? " · " + esc(a.aguarda) : ""}`;
+    else info = `Parou em <b>${esc(a.etapa)}</b>`;
+    const hist = a.ultimas.slice().reverse().map(h =>
+      `<li><span class="r-${h.resultado}">${esc(RES[h.resultado] || h.resultado)}</span> · ${esc(h.etapa)} (rodada ${h.rodada}) · ${esc(h.modelo)} · ${hora(h.inicio)}–${hora(h.fim)}<br><span class="sub">${esc(h.nota)}</span></li>`).join("");
+    return `<div class="cartao"><div class="topo"><div><div class="titulo">${esc(a.titulo)}</div>${a.descricao ? `<div class="desc">${esc(a.descricao)}</div>` : ""}</div>
+      <span class="selo s-${a.estado}">${esc(ESTADOS[a.estado] || a.estado)}</span></div>
+      <div class="etapas">${barras}</div>
+      <div class="linha-info">${info} · etapa ${a.etapa_n} de ${a.etapas_total} · rodada ${a.rodada} de ${a.max_rodadas}</div>
+      ${hist ? `<details><summary>Últimas execuções (${a.execucoes})</summary><ul class="hist">${hist}</ul></details>` : ""}</div>`;
+  }).join("") : `<div class="cartao vazio">Nenhuma atividade na fila ainda.</div>`;
+
+  document.getElementById("pistas").innerHTML = st.pistas.map(p => {
+    const med = (rot, v, piso) => v == null ? "" : `<div class="medidor"><span>${rot}</span><div class="trilho"><div class="cheio" style="width:${Math.max(0, Math.min(100, v))}%"></div>${piso != null && piso <= 100 ? `<div class="piso" style="left:${piso}%" title="piso"></div>` : ""}</div><span class="val">${Math.round(v)}%</span></div>`;
+    return `<div class="pista"><span class="nome">${esc(p.nome)}</span>
+      <span class="estado ${p.aberta ? "r-ok" : "r-erro"}">${p.aberta ? `aberta · ${p.ocupadas}/${p.vagas} em uso` : "fechada"}</span>
+      ${!p.aberta ? `<span class="sub" style="grid-column:1/-1">${esc(p.motivo)}</span>` : ""}
+      ${med("semana", p.livre_semana, p.piso_semana)}${med("5 h", p.livre_5h, null)}</div>`;
+  }).join("") + `<div class="sub" style="margin-top:8px">Barra = quanto sobra. O traço marca o piso: abaixo dele o maestro não usa a cota.</div>`;
+
+  document.getElementById("eventos").innerHTML = st.eventos.length ? st.eventos.map(e =>
+    `<li><time>${diaHora(e.em)}</time><span class="${e.importante ? "imp" : ""}">${esc(e.texto)}</span></li>`).join("")
+    : `<li class="vazio">Nada ainda.</li>`;
+}
+
+async function atualizar() {
+  try { desenhar(await buscar()); }
+  catch (e) { document.getElementById("sub").textContent = "Não consegui ler o status agora. Tento de novo em 2 minutos."; }
+}
+atualizar();
+setInterval(atualizar, 120000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) atualizar(); });
+</script>
+</body>
+</html>
